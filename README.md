@@ -5,7 +5,7 @@
 **M.Sc. Mathematics Graduate · Data Science & AI Training Completed · Open to Entry-Level Opportunities**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mahesh-s-a77529334-mr/)
-[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github)](https://github.com/maheshmk30061999-ai?tab=repositories)
+[[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github)](https://docs.github.com/en/get-started)](https://github.com/maheshmk30061999-ai?tab=repositories)
 
 ---
 
@@ -36,7 +36,9 @@ Practical experience gained through Data Science & AI training, independent proj
 
 ## Technical Skills
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas) ![Scikit learn](https://img.shields.io/badge/Scikit%20learn-F7931E?style=flat-square&logo=scikitlearn) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)
+Click any technology badge to open its learning resources or official documentation.
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python)](https://docs.python.org/3/tutorial/) [![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql)](https://learn.microsoft.com/en-us/sql/t-sql/tutorial-writing-transact-sql-statements) [![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi)](https://learn.microsoft.com/en-us/training/powerplatform/power-bi) [![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas)](https://pandas.pydata.org/docs/getting_started/index.html) [![Scikit learn](https://img.shields.io/badge/Scikit%20learn-F7931E?style=flat-square&logo=scikitlearn)](https://scikit-learn.org/stable/tutorial/index.html) [![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow)](https://www.tensorflow.org/tutorials) [![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit)](https://docs.streamlit.io/get-started) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://docs.github.com/en/get-started) [![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy)](https://numpy.org/learn/) [![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras)](https://keras.io/getting_started/) [![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel)](https://support.microsoft.com/en-us/excel) [![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git)](https://git-scm.com/book/en/v2)
 
 
 | Area | Tools and Technologies |
@@ -52,13 +54,13 @@ Practical experience gained through Data Science & AI training, independent proj
 
 ---
 
-## Live Applications
+## Featured Applications & Demos
 
 ### 🎯 Customer Churn Prediction
 
 Interactive classification app with churn probability and high-risk alerts. The illustrated sample returns **72.99% predicted churn probability**, not model accuracy.
 
-**Stack:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy) ![Scikit learn](https://img.shields.io/badge/Scikit%20learn-F7931E?style=flat-square&logo=scikitlearn) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit)
+**Stack:** [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python)](https://docs.python.org/3/tutorial/) [![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy)](https://numpy.org/learn/) [![Scikit learn](https://img.shields.io/badge/Scikit%20learn-F7931E?style=flat-square&logo=scikitlearn)](https://scikit-learn.org/stable/tutorial/index.html) [![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit)](https://docs.streamlit.io/get-started)
 
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://churn-prediction-app-gyhqspl9ep3cmuqtggb9bk.streamlit.app) · [Source Code](https://github.com/maheshmk30061999-ai/churn-prediction-app)
 
@@ -67,15 +69,27 @@ Interactive classification app with churn probability and high-risk alerts. The 
 
 ### 📈 Retail Sales Prediction AI
 
-**Stack:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python) ![Scikit learn](https://img.shields.io/badge/Scikit%20learn-F7931E?style=flat-square&logo=scikitlearn) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit)
+**Stack:** [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python)](https://docs.python.org/3/tutorial/) [![Scikit learn](https://img.shields.io/badge/Scikit%20learn-F7931E?style=flat-square&logo=scikitlearn)](https://scikit-learn.org/stable/tutorial/index.html) [![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas)](https://pandas.pydata.org/docs/getting_started/index.html) [![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit)](https://docs.streamlit.io/get-started)
 
 Random Forest regression application for daily retail sales prediction and 12-week forecasting scenarios. The project README reports an R² score of 0.9324, MAE of 574.02 and RMSE of 907.87.
 
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://sales-prediction-ai-k376thmymqszdcpioenwvo.streamlit.app/) · [Source Code](https://github.com/maheshmk30061999-ai/sales-prediction-ai)
 
+[![Retail sales prediction preview](https://github.com/maheshmk30061999-ai/sales-prediction-ai/blob/main/screenshots/single-day-prediction.png?raw=true)](https://github.com/maheshmk30061999-ai/sales-prediction-ai)
+
+### 💳 Loan Approval Prediction
+
+Interactive classification prototype using applicant and financial attributes to predict loan approval or rejection.
+
+**Stack:** [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python)](https://docs.python.org/3/tutorial/) [![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy)](https://numpy.org/learn/) [![Scikit learn](https://img.shields.io/badge/Scikit%20learn-F7931E?style=flat-square&logo=scikitlearn)](https://scikit-learn.org/stable/tutorial/index.html) [![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit)](https://docs.streamlit.io/get-started)
+
+[Source Code & Project Documentation](https://github.com/maheshmk30061999-ai/loan-prediction-app)
+
+[![Loan prediction preview](https://github.com/maheshmk30061999-ai/loan-prediction-app/blob/main/app.png.png?raw=true)](https://github.com/maheshmk30061999-ai/loan-prediction-app)
+
 ### 🛒 Walmart Sales Dashboard
 
-**Stack:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit) ![HTML CSS](https://img.shields.io/badge/HTML%20CSS-E34F26?style=flat-square&logo=html5)
+**Stack:** [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python)](https://docs.python.org/3/tutorial/) [![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas)](https://pandas.pydata.org/docs/getting_started/index.html) [![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit)](https://docs.streamlit.io/get-started) [![HTML CSS](https://img.shields.io/badge/HTML%20CSS-E34F26?style=flat-square&logo=html5)](https://developer.mozilla.org/en-US/docs/Learn_web_development)
 
 Interactive retail analytics dashboard with CSV validation, store and date filters, KPI cards, holiday comparisons and downloadable data. The demonstrated dataset covers **45 stores, 6,435 records and 6.74 billion in total sales**.
 
