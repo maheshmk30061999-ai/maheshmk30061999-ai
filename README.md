@@ -18,6 +18,22 @@ I combine my mathematics background with practical skills in data analytics, mac
 - Exploring Generative AI, RAG and agentic workflows.
 - Open to entry-level Data Analyst, Data Scientist and AI Engineer roles.
 
+## Hands-on Experience | Project-Based
+
+Practical experience gained through Data Science & AI training, independent projects and application development.
+
+| Area | Practical Experience |
+| --- | --- |
+| Data Analysis | Validated CSV inputs, filtered and aggregated retail sales data using pandas, and identified store performance and holiday trends. [Walmart Sales Dashboard](https://github.com/maheshmk30061999-ai/walmart-sales-dashboard) |
+| SQL & Business Intelligence | Connected an existing AdventureWorks SQL database to Power BI Desktop and created sales visualizations by weekday, quarter, geography and customer commute distance. [Power BI Project](https://github.com/maheshmk30061999-ai/adventureworks-powerbi-dashboard) |
+| Machine Learning | Applied classification to customer churn and loan approval prediction, and Random Forest regression to retail sales forecasting. [Churn](https://github.com/maheshmk30061999-ai/churn-prediction-app) · [Loan](https://github.com/maheshmk30061999-ai/loan-prediction-app) · [Sales Forecasting](https://github.com/maheshmk30061999-ai/sales-prediction-ai) |
+| Deep Learning & NLP | Practiced image classification using VGG16 transfer learning, TensorFlow and Keras, alongside NLP coursework in text processing and neural-network concepts. |
+| Application Development & Deployment | Integrated saved ML models into interactive Streamlit interfaces; published retail sales prediction and Walmart analytics applications through Streamlit Community Cloud. |
+| Conversational AI | Practiced integrating the OpenAI API, streaming responses and chat session history through a Streamlit template-based chatbot. [Chatbot](https://github.com/maheshmk30061999-ai/chatbot) |
+| Version Control & Documentation | Maintained project repositories, README documentation, dependencies, screenshots and application links using GitHub. |
+
+**Project highlights:** Retail sales forecasting, customer retention analysis, loan approval classification, interactive KPI dashboards and SQL-to-Power BI reporting.
+
 ## Technical Skills
 
 | Area | Tools and Technologies |
