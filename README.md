@@ -26,6 +26,7 @@ I combine my mathematics background with practical skills in data analytics, mac
 | Data Analytics & BI | pandas, NumPy, Excel, Power BI |
 | Machine Learning | scikit-learn, classification, regression, model evaluation |
 | Deep Learning | TensorFlow, Keras, CNN, VGG16 |
+| Natural Language Processing | NLP fundamentals, text processing |
 | Application Development | Streamlit, Google Colab, Git, GitHub |
 | Conversational AI | OpenAI API, chat interfaces, session state |
 | Currently Exploring | FastAPI, Generative AI, RAG, agentic workflows |
@@ -59,7 +60,25 @@ Interactive retail analytics dashboard with CSV validation, store and date filte
 | Global GDP Dashboard | Streamlit template-based visualization of historical World Bank GDP data. | [View project](https://github.com/maheshmk30061999-ai/gdp-dashboard) |
 | Conversational AI Chatbot | Streamlit template-based OpenAI chatbot with streaming responses and session history. | [View project](https://github.com/maheshmk30061999-ai/chatbot) |
 
+## Power BI Portfolio
+
+### AdventureWorks Online Sales Dashboard
+
+A Power BI Desktop report for exploring retail sales across calendar quarters, days of the week, countries and customer commute-distance segments.
+
+- Day-of-week sales comparison using a column chart.
+- Calendar quarter sales distribution using a donut chart.
+- Geographic sales visualization by country.
+- Commute-distance sales segmentation using a funnel chart.
+- The exported report shows Sunday sales of approximately ₹4.3M and sales of approximately ₹11.21M for the 0–1 mile commute segment.
+
+**Tools:** Power BI Desktop, Excel sales data, interactive data visualization and business intelligence.
+
+Report files reviewed: AdventureWorksSales.pbix and AdventureWorksSales.pdf. Public report link not yet available.
+
 ## Additional Learning Projects
+
+- **Natural Language Processing (NLP):** Coursework and practice in text processing and neural-network concepts; project repository and evaluation results not yet published.
 
 - **Cat vs. Dog Image Classification:** VGG16 transfer learning with TensorFlow and Keras in Google Colab.
 - **AI Business Intelligence Copilot:** Exploratory prototype concept for natural-language business data analysis, forecasting and document Q&A; not presented as a deployed application.
