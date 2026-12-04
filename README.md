@@ -1,6 +1,6 @@
 # Hi, I'm Mahesh S 👋
 
-### Aspiring Data Scientist | Data Analyst | AI Engineer
+### Data Science & AI Portfolio | Data Analytics · Machine Learning · Business Intelligence
 
 **M.Sc. Mathematics Graduate · Data Science & AI Training Completed · Open to Entry-Level Opportunities**
 
@@ -36,6 +36,9 @@ Practical experience gained through Data Science & AI training, independent proj
 
 ## Technical Skills
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas) ![Scikit learn](https://img.shields.io/badge/Scikit%20learn-F7931E?style=flat-square&logo=scikitlearn) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)
+
+
 | Area | Tools and Technologies |
 | --- | --- |
 | Programming & Databases | Python, SQL |
@@ -51,13 +54,28 @@ Practical experience gained through Data Science & AI training, independent proj
 
 ## Live Applications
 
+### 🎯 Customer Churn Prediction
+
+Interactive classification app with churn probability and high-risk alerts. The illustrated sample returns **72.99% predicted churn probability**, not model accuracy.
+
+**Stack:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy) ![Scikit learn](https://img.shields.io/badge/Scikit%20learn-F7931E?style=flat-square&logo=scikitlearn) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit)
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://churn-prediction-app-gyhqspl9ep3cmuqtggb9bk.streamlit.app) · [Source Code](https://github.com/maheshmk30061999-ai/churn-prediction-app)
+
+[![Churn prediction preview](https://github.com/maheshmk30061999-ai/churn-prediction-app/blob/main/Screenshot%202026-12-04%20125008.png?raw=true)](https://github.com/maheshmk30061999-ai/churn-prediction-app)
+
+
 ### 📈 Retail Sales Prediction AI
+
+**Stack:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python) ![Scikit learn](https://img.shields.io/badge/Scikit%20learn-F7931E?style=flat-square&logo=scikitlearn) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit)
 
 Random Forest regression application for daily retail sales prediction and 12-week forecasting scenarios. The project README reports an R² score of 0.9324, MAE of 574.02 and RMSE of 907.87.
 
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://sales-prediction-ai-k376thmymqszdcpioenwvo.streamlit.app/) · [Source Code](https://github.com/maheshmk30061999-ai/sales-prediction-ai)
 
 ### 🛒 Walmart Sales Dashboard
+
+**Stack:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit) ![HTML CSS](https://img.shields.io/badge/HTML%20CSS-E34F26?style=flat-square&logo=html5)
 
 Interactive retail analytics dashboard with CSV validation, store and date filters, KPI cards, holiday comparisons and downloadable data. The demonstrated dataset covers **45 stores, 6,435 records and 6.74 billion in total sales**.
 
