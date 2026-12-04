@@ -62,7 +62,7 @@ Interactive retail analytics dashboard with CSV validation, store and date filte
 
 ## Power BI Portfolio
 
-### AdventureWorks Online Sales Dashboard
+### [AdventureWorks Online Sales Dashboard](https://github.com/maheshmk30061999-ai/adventureworks-powerbi-dashboard)
 
 A Power BI Desktop report for exploring retail sales across calendar quarters, days of the week, countries and customer commute-distance segments.
 
@@ -72,9 +72,11 @@ A Power BI Desktop report for exploring retail sales across calendar quarters, d
 - Commute-distance sales segmentation using a funnel chart.
 - The exported report shows Sunday sales of approximately ₹4.3M and sales of approximately ₹11.21M for the 0–1 mile commute segment.
 
-**Tools:** Power BI Desktop, Excel sales data, interactive data visualization and business intelligence.
+**Tools:** SQL database (author-reported workflow), Power BI Desktop, Excel sales data, interactive data visualization and business intelligence.
 
-Report files reviewed: AdventureWorksSales.pbix and AdventureWorksSales.pdf. Public report link not yet available.
+[View project documentation and example SQL queries](https://github.com/maheshmk30061999-ai/adventureworks-powerbi-dashboard)
+
+Report files reviewed: AdventureWorksSales.pbix and AdventureWorksSales.pdf. Project repository is available; original report upload is pending.
 
 ## Additional Learning Projects
 
