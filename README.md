@@ -72,9 +72,11 @@ A Power BI Desktop report for exploring retail sales across calendar quarters, d
 - Commute-distance sales segmentation using a funnel chart.
 - The exported report shows Sunday sales of approximately ₹4.3M and sales of approximately ₹11.21M for the 0–1 mile commute segment.
 
-**Tools:** SQL database (author-reported workflow), Power BI Desktop, Excel sales data, interactive data visualization and business intelligence.
+**Workflow:** Connected an existing AdventureWorks SQL database to Power BI Desktop to build sales visualizations and business insights. Excel is a supporting reference file, not the database connection source.
 
-[View project documentation and example SQL queries](https://github.com/maheshmk30061999-ai/adventureworks-powerbi-dashboard)
+**Tools:** SQL database, Power BI Desktop, data visualization and business intelligence.
+
+[View project documentation](https://github.com/maheshmk30061999-ai/adventureworks-powerbi-dashboard)
 
 Report files reviewed: AdventureWorksSales.pbix and AdventureWorksSales.pdf. Project repository is available; original report upload is pending.
 
