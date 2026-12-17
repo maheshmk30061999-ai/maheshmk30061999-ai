@@ -29,7 +29,7 @@ I build project-based solutions that turn raw data into business insights, relat
 
 | Project | Method and evidence | Explore |
 | --- | --- | --- |
-| **Rossmann Retail Sales Prediction** | Random Forest regression, single-day predictions and 12-week scenarios. Held-out export: R² 0.9324, MAE 574.02, RMSE 907.87 (9,450 rows). | [Repository](https://github.com/maheshmk30061999-ai/sales-prediction-ai) · [Live app](https://sales-prediction-ai-k376thmymqszdcpioenwvo.streamlit.app/) |
+| **Rossmann Retail Sales Prediction** | Random Forest regression, single-day predictions and 12-week scenarios. Held-out export: R² 0.9324, MAE 574.02, RMSE 907.87 (9,450 rows). | [Repository](https://github.com/maheshmk30061999-ai/sales-prediction-ai) · [Hosted app (rebuild pending)](https://sales-prediction-ai-k376thmymqszdcpioenwvo.streamlit.app/) |
 | **Customer Churn Prediction** | Interactive classification with tenure and billing features, probability threshold of 0.55 and high-risk signals. Independent three-feature logistic regression benchmark: ROC-AUC 0.8104 (1,409 held-out rows); separate from the deployed model. | [Repository](https://github.com/maheshmk30061999-ai/churn-prediction-app) · [Live app](https://churn-prediction-app-gyhqspl9ep3cmuqtggb9bk.streamlit.app) |
 | **Loan Approval Classification** | Educational classifier demo using encoded applicant attributes and a saved model. Not a lending decision system. | [Repository](https://github.com/maheshmk30061999-ai/loan-prediction-app) |
 | **RFM Customer Segmentation** | Log-transformed and standardized RFM, K-Means clustering and actionable cluster profiles; 4 groups, silhouette 0.3368. | [Original notebook](https://github.com/maheshmk30061999-ai/online-retail-customer-segmentation/blob/main/Online_Retail_Customer_Segmentation.ipynb) |
@@ -40,6 +40,8 @@ I build project-based solutions that turn raw data into business insights, relat
 - [Walmart KPI validation code](https://github.com/maheshmk30061999-ai/walmart-sales-dashboard/blob/main/validate_kpis.py)
 - [Rossmann prediction validation code](https://github.com/maheshmk30061999-ai/sales-prediction-ai/blob/main/validate_predictions.py)
 - [Churn independent baseline benchmark](https://github.com/maheshmk30061999-ai/churn-prediction-app/blob/main/evaluate_baseline.py)
+
+Live smoke tests on 17 Dec 2026 verified the Walmart CSV analytics and churn prediction workflows. The Rossmann saved model passed a local compatibility test; hosted runtime verification remains pending. Details are documented in each project README.
 
 ## Technical toolkit
 
