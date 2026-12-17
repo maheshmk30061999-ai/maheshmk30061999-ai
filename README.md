@@ -20,19 +20,26 @@ I build project-based solutions that turn raw data into business insights, relat
 
 | Project | Business problem and evidence | Explore |
 | --- | --- | --- |
-| **Online Retail & Customer Segmentation** | Cleaned 541,909 lines to 392,692 valid purchases; analyzed 18,532 orders and 4,338 customers. Top 10% of customers contributed 61.45% of purchase revenue. 20 T-SQL analyses and independently reproduced Python KPIs. | [Repository](https://github.com/maheshmk30061999-ai/online-retail-customer-segmentation) · [SQL](https://github.com/maheshmk30061999-ai/online-retail-customer-segmentation/blob/main/Online_Retail_Analysis.sql) · [KPI checks](https://github.com/maheshmk30061999-ai/online-retail-customer-segmentation/blob/main/KPI_Validation.md) |
+| **Online Retail & Customer Segmentation** | Cleaned 541,909 lines to 392,692 valid purchases; analyzed 18,532 orders and 4,338 customers. Top 10% of customers contributed 61.45% of purchase revenue. 20 T-SQL analyses and eight independently reproduced Python KPIs. | [Repository](https://github.com/maheshmk30061999-ai/online-retail-customer-segmentation) · [SQL](https://github.com/maheshmk30061999-ai/online-retail-customer-segmentation/blob/main/Online_Retail_Analysis.sql) · [KPI checks](https://github.com/maheshmk30061999-ai/online-retail-customer-segmentation/blob/main/KPI_Validation.md) |
 | **Walmart Sales KPI Dashboard** | 6,435 weekly records across 45 stores; store ranking, weekly sales and holiday comparisons, filters and CSV export. | [Repository](https://github.com/maheshmk30061999-ai/walmart-sales-dashboard) · [Live app](https://walmart-sales-dashboard-nrskytkuhtfilz3qbuioct.streamlit.app/) |
 | **AdventureWorks BI Data Modeling** | Nine relational tables, including 1,000 fact sales records; Power Query, fact/dimension relationships, cardinality and model exploration. | [Repository](https://github.com/maheshmk30061999-ai/Adventure-Works-Power-BI-Data-Modeling) · [Data model](https://github.com/maheshmk30061999-ai/Adventure-Works-Power-BI-Data-Modeling/blob/main/Model_view.png) |
-| **AdventureWorks Sales BI Dashboard** | SQL-connected Power BI report exploring weekday, quarter, geography and commute-distance sales patterns. | [Repository](https://github.com/maheshmk30061999-ai/adventureworks-powerbi-dashboard) |
+| **AdventureWorks Sales BI Dashboard** | SQL-connected Power BI report exploring weekday, quarter, geography and commute-distance sales patterns; original aggregate report published. | [Repository](https://github.com/maheshmk30061999-ai/adventureworks-powerbi-dashboard) · [PDF report](https://github.com/maheshmk30061999-ai/adventureworks-powerbi-dashboard/blob/main/AdventureWorksSales.pdf) |
 
 ## Machine Learning & Predictive Modeling
 
 | Project | Method and evidence | Explore |
 | --- | --- | --- |
 | **Rossmann Retail Sales Prediction** | Random Forest regression, single-day predictions and 12-week scenarios. Held-out export: R² 0.9324, MAE 574.02, RMSE 907.87 (9,450 rows). | [Repository](https://github.com/maheshmk30061999-ai/sales-prediction-ai) · [Live app](https://sales-prediction-ai-k376thmymqszdcpioenwvo.streamlit.app/) |
-| **Customer Churn Prediction** | Interactive classification with tenure and billing features, probability threshold of 0.55 and high-risk signals. Training metrics are not attributed to the deployed artifact without model provenance. | [Repository](https://github.com/maheshmk30061999-ai/churn-prediction-app) · [Live app](https://churn-prediction-app-gyhqspl9ep3cmuqtggb9bk.streamlit.app) |
+| **Customer Churn Prediction** | Interactive classification with tenure and billing features, probability threshold of 0.55 and high-risk signals. Independent three-feature logistic regression benchmark: ROC-AUC 0.8104 (1,409 held-out rows); separate from the deployed model. | [Repository](https://github.com/maheshmk30061999-ai/churn-prediction-app) · [Live app](https://churn-prediction-app-gyhqspl9ep3cmuqtggb9bk.streamlit.app) |
 | **Loan Approval Classification** | Educational classifier demo using encoded applicant attributes and a saved model. Not a lending decision system. | [Repository](https://github.com/maheshmk30061999-ai/loan-prediction-app) |
 | **RFM Customer Segmentation** | Log-transformed and standardized RFM, K-Means clustering and actionable cluster profiles; 4 groups, silhouette 0.3368. | [Original notebook](https://github.com/maheshmk30061999-ai/online-retail-customer-segmentation/blob/main/Online_Retail_Customer_Segmentation.ipynb) |
+
+## Reproducible evidence
+
+- [Online Retail KPI validation](https://github.com/maheshmk30061999-ai/online-retail-customer-segmentation/blob/main/KPI_Validation.md)
+- [Walmart KPI validation code](https://github.com/maheshmk30061999-ai/walmart-sales-dashboard/blob/main/validate_kpis.py)
+- [Rossmann prediction validation code](https://github.com/maheshmk30061999-ai/sales-prediction-ai/blob/main/validate_predictions.py)
+- [Churn independent baseline benchmark](https://github.com/maheshmk30061999-ai/churn-prediction-app/blob/main/evaluate_baseline.py)
 
 ## Technical toolkit
 
